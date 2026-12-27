@@ -1,0 +1,5 @@
+File halte.csv, rute.csv, populasi.csv, dan permukiman.geojson di folder data utama
+adalah DATA DEMO dari versi awal proyek, bukan dataset DKI Jakarta final.
+
+Untuk analisis DKI Jakarta gunakan folder data/dki/ setelah menjalankan
+scripts/download_dki_data.py dan menambahkan data populasi serta polygon permukiman final.

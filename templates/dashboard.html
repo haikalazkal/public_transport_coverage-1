@@ -1,0 +1,150 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="app-shell">
+    <header class="header">
+        <div>
+            <p class="eyebrow">PROYEK 03 · GEOSPATIAL ANALYSIS</p>
+            <h1>Public Transportation Coverage Analysis</h1>
+            <p class="subtitle">Analisis kesenjangan layanan transportasi publik berdasarkan halte, rute, frekuensi, populasi, dan permukiman.</p>
+        </div>
+    </header>
+
+    <section class="filters">
+        <div class="filter-group">
+            <label>Radius Layanan</label>
+            <select id="radius">
+                <option value="500">500 meter</option>
+                <option value="1000" selected>1.000 meter</option>
+                <option value="1500">1.500 meter</option>
+                <option value="2000">2.000 meter</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Wilayah</label>
+            <select id="wilayah">
+                <option value="Semua">Semua Wilayah</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Status Cakupan</label>
+            <select id="status">
+                <option value="Semua">Semua</option>
+                <option value="Tidak Terlayani">Tidak Terlayani</option>
+                <option value="Cakupan Rendah">Cakupan Rendah</option>
+                <option value="Cakupan Sedang">Cakupan Sedang</option>
+                <option value="Cakupan Tinggi">Cakupan Tinggi</option>
+            </select>
+        </div>
+
+        <div class="filter-group">
+            <label>Minimum Frekuensi</label>
+            <input id="min-frequency" type="number" value="0" min="0">
+        </div>
+
+        <button id="apply-filter" class="btn-primary">Terapkan Filter</button>
+    </section>
+
+    <section class="kpi-grid">
+        <div class="kpi-card">
+            <span>Jumlah Halte</span>
+            <strong id="kpi-halte">-</strong>
+            <small>halte terdaftar</small>
+        </div>
+        <div class="kpi-card">
+            <span>Luas Terlayani</span>
+            <strong id="kpi-coverage">-</strong>
+            <small>persentase area permukiman</small>
+        </div>
+        <div class="kpi-card">
+            <span>Frekuensi</span>
+            <strong id="kpi-frequency">-</strong>
+            <small>perjalanan harian</small>
+        </div>
+        <div class="kpi-card danger">
+            <span>Wilayah Tidak Terlayani</span>
+            <strong id="kpi-gap">-</strong>
+            <small>perlu perhatian</small>
+        </div>
+    </section>
+
+    <section class="grid-two">
+        <div class="panel large">
+            <div class="panel-title">
+                <h2>Peta Kesenjangan Transportasi</h2>
+                <span>Choropleth Map</span>
+            </div>
+            <div id="coverage-map" class="chart map-chart"></div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-title">
+                <h2>Lokasi Halte</h2>
+                <span>Scatter Map</span>
+            </div>
+            <div id="halte-map" class="chart map-chart"></div>
+        </div>
+    </section>
+
+    <section class="grid-two">
+        <div class="panel">
+            <div class="panel-title">
+                <h2>Cakupan per Wilayah</h2>
+                <span>Bar Chart</span>
+            </div>
+            <div id="coverage-bar" class="chart"></div>
+        </div>
+
+        <div class="panel">
+            <div class="panel-title">
+                <h2>Distribusi Cakupan</h2>
+                <span>Histogram</span>
+            </div>
+            <div id="coverage-histogram" class="chart"></div>
+        </div>
+    </section>
+
+    <section class="panel">
+        <div class="panel-title">
+            <h2>Jaringan Rute Transportasi</h2>
+            <span>Line Map</span>
+        </div>
+        <div id="route-map" class="chart route-chart"></div>
+    </section>
+
+    <section class="panel">
+        <div class="panel-title">
+            <div>
+                <h2>Wilayah Prioritas</h2>
+                <p class="muted">Wilayah dengan cakupan terendah menjadi kandidat prioritas peningkatan layanan.</p>
+            </div>
+            <div class="export-buttons">
+                <a href="/export/csv" class="btn-secondary">Export CSV</a>
+                <a href="/export/geojson" class="btn-secondary">Export GeoJSON</a>
+            </div>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Wilayah</th>
+                        <th>Penduduk</th>
+                        <th>Luas Wilayah</th>
+                        <th>Luas Terlayani</th>
+                        <th>Cakupan</th>
+                        <th>Frekuensi</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="coverage-table"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        <p>Public Transportation Coverage Analysis · Flask · GeoPandas · Plotly · MySQL</p>
+    </footer>
+</div>
+{% endblock %}

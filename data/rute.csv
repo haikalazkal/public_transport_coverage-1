@@ -1,0 +1,4 @@
+rute_id,nama_rute,frekuensi_harian,geometry
+R001,Rute Utama,60,"LINESTRING (108.52 -6.74, 108.54 -6.72, 108.55 -6.71, 108.57 -6.70)"
+R002,Rute Timur,45,"LINESTRING (108.55 -6.71, 108.57 -6.72, 108.58 -6.74)"
+R003,Rute Selatan,35,"LINESTRING (108.53 -6.72, 108.55 -6.735, 108.565 -6.74)"

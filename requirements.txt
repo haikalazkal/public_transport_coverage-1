@@ -1,0 +1,11 @@
+Flask>=3.0
+pandas>=2.0
+numpy>=1.24
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.5
+fiona>=1.9
+plotly>=5.18
+mysql-connector-python>=8.2
+
+requests

@@ -1,0 +1,170 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "wilayah": "Kecamatan Pusat"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.535,
+              -6.725
+            ],
+            [
+              108.555,
+              -6.725
+            ],
+            [
+              108.555,
+              -6.705
+            ],
+            [
+              108.535,
+              -6.705
+            ],
+            [
+              108.535,
+              -6.725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wilayah": "Kecamatan Utara"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.535,
+              -6.705
+            ],
+            [
+              108.555,
+              -6.705
+            ],
+            [
+              108.555,
+              -6.685
+            ],
+            [
+              108.535,
+              -6.685
+            ],
+            [
+              108.535,
+              -6.705
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wilayah": "Kecamatan Timur"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.555,
+              -6.725
+            ],
+            [
+              108.58,
+              -6.725
+            ],
+            [
+              108.58,
+              -6.705
+            ],
+            [
+              108.555,
+              -6.705
+            ],
+            [
+              108.555,
+              -6.725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wilayah": "Kecamatan Selatan"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.535,
+              -6.75
+            ],
+            [
+              108.555,
+              -6.75
+            ],
+            [
+              108.555,
+              -6.725
+            ],
+            [
+              108.535,
+              -6.725
+            ],
+            [
+              108.535,
+              -6.75
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "wilayah": "Kecamatan Barat"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.51,
+              -6.725
+            ],
+            [
+              108.535,
+              -6.725
+            ],
+            [
+              108.535,
+              -6.705
+            ],
+            [
+              108.51,
+              -6.705
+            ],
+            [
+              108.51,
+              -6.725
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

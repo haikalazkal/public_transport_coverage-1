@@ -1,0 +1,9 @@
+halte_id,nama,latitude,longitude,frekuensi_harian
+H001,Halte Pusat, -6.7100,108.5500,40
+H002,Halte Utara, -6.7000,108.5600,35
+H003,Halte Timur, -6.7200,108.5700,45
+H004,Halte Selatan, -6.7350,108.5500,30
+H005,Halte Barat, -6.7200,108.5300,25
+H006,Halte Kampus, -6.7050,108.5400,50
+H007,Halte Pasar, -6.7250,108.5450,42
+H008,Halte Terminal, -6.7400,108.5650,55

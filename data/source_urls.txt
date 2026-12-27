@@ -1,0 +1,15 @@
+SUMBER DATA DKI JAKARTA
+
+Halte/rute:
+https://services8.arcgis.com/mpSDBlkEzjS62WgX/ArcGIS/rest/services/TransJakarta_Network/FeatureServer
+https://gtfs.transjakarta.co.id/files/file_gtfs.zip
+https://satudata.jakarta.go.id/open-data/detail/data-lokasi-transjakarta-dki-jakarta
+
+Populasi:
+https://satudata.jakarta.go.id/dataset/data-penduduk
+
+Batas kelurahan:
+https://services8.arcgis.com/mpSDBlkEzjS62WgX/ArcGIS/rest/services/Batas_Kelurahan_Provinsi_DKI_Jakarta/FeatureServer
+
+Pola ruang/RDTR:
+https://tataruang.jakarta.go.id/server/rest/services/RDTR_2022/Rencana_Pola_Ruang_RDTR_2022/MapServer
